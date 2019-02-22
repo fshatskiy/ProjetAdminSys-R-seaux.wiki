@@ -4,7 +4,7 @@
 1. Mise à jour - `apt-get update`
 2. VIM
 
-### Installation et configuration du fail2ban
+## Installation et configuration du fail2ban
 ### Installation
 fail2ban - `apt-get install fail2ban`
 
