@@ -5,10 +5,10 @@
 2. VIM
 
 ### Installation et configuration du fail2ban
-**Installation**
+### Installation
 fail2ban - `apt-get install fail2ban`
 
-**Configuration**
+### Configuration
 On doit donc éditer le fichier etc/fail2ban/jail.conf, avec VIM :
 
 `vim /etc/fail2ban/jail.conf`
@@ -27,7 +27,7 @@ Par défaut, on a mta = sendmail. Ca veut simplement dire que fail2ban utilisera
 `Destemail = f.shatskiy@students.ephec.be`
 7. Redémarrer fail2ban
 
-**Installation de sendmail**
+### Installation de sendmail
 
 1. `Apt-get install sendmail`
 2. On valide avec « Y », et on vérifie que tout se passe bien en s’envoyant un mail de test grâce à la commande suivante :
