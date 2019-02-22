@@ -1,0 +1,1 @@
+# Configuration fail2ban
