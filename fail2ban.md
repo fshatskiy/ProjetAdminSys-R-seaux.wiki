@@ -5,10 +5,10 @@
 2. VIM
 
 ### Installation et configuration du fail2ban
-**Installation : **
+**Installation**
 fail2ban - `apt-get install fail2ban`
 
-**Configuration : **
+**Configuration**
 On doit donc éditer le fichier etc/fail2ban/jail.conf, avec VIM :
 
 `vim /etc/fail2ban/jail.conf`
