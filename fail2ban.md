@@ -14,6 +14,8 @@ On doit donc éditer le fichier `etc/fail2ban/jail.conf`, avec VIM :
 `vim /etc/fail2ban/jail.conf`
 
 1. Chercher la ligne qui commence par « **ignoreip** » 
+***
+
 Cette ligne définit les adresses IP qui seront ignorées par le processus de filtrage de fail2ban.
 Cela peut être pratique pour ne pas s'auto-ban du serveur. 
 2. Ajoutez votre IP derrière l’IP locale (en laissant un espace entre l’IP 127.0.0.1/8 et la votre).
