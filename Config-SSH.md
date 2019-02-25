@@ -11,12 +11,20 @@ On crée une clé ssh:
 La clé est de type RSA code sur 4096 bits
 
 On crée un repértoire .ssh et authorized_keys dans la racine du vps ainsi que .ssh dans le ~ qui est est le compte sur lequel on est connecté.
+***
+
 On move les clés generés dans le .ssh/authorized_keys.
+***
+
 On concatène la clé publique vers le ~/.ssh/athorized_keys qui va permettre de nous connecter sur le VPS.
 Pour concatèner la clé publique: 
 `cat id_rsa.pub > ~/.ssh/authorized_keys`
+***
+
 Les commandes sont les suivantes pour la racine:        
 `mv id_rsa .ssh/authorized_keys`
+***
+
 Et la clé publique on peut supprimer vu qu'on a concaténé avant.
 
 Après on copie le contenu de la clé privé dans un fichier texte et on génère une clé via puTTY gen.  
