@@ -10,10 +10,10 @@ On crée une clé ssh:
 
 La clé est de type RSA code sur 4096 bits
 
-On crée un repértoire .ssh et authorized_keys dans la racine du vps ainsi que .ssh dans le ~ qui est est le compte sur lequel on est connecté.
+On crée un repértoire .ssh et authorized_keys dans la racine du vps ainsi que .ssh dans le ~ qui est le compte du root.
 
 
-On move les clés generés dans le .ssh/authorized_keys.
+On move les clés générés dans le .ssh/authorized_keys.
 
 
 On concatène la clé publique vers le ~/.ssh/athorized_keys qui va permettre de nous connecter sur le VPS.
@@ -25,7 +25,7 @@ Les commandes sont les suivantes pour la racine:
 `mv id_rsa .ssh/authorized_keys`
 
 
-Et la clé publique on peut supprimer vu qu'on a concaténé avant.
+La clé publique on peut supprimer vu qu'on a concaténé avant.
 
 Après on copie le contenu de la clé privé dans un fichier texte et on génère une clé via puTTY gen.  
 Si tout marche correctement et qu'on sait se connecter via la clé ssh avec le root, on ajoute les droits de root à notre compte pour la question de sécurité.
@@ -34,9 +34,9 @@ Pour le second compte, on crée la clé ssh, on concatène la clé public sur no
 Par exemple: 
 `cat id_rsa.pub > home/[user]/.ssh/authorized_keys`
 Et après on va dans puttyGen et on refait la même démarche qu'avant.
-Après ceci on peut supprimer la clé privé du VPS.
+Après ceci on peut supprimer la clé privé.
 
-Après on désactive la connection en root dans le root pour cela il faut aller dans:     
+Après on désactive la connexion en root dans le root pour cela il faut aller dans:     
 `/etc/ssh/sshd_config`    
 Après on change le    
 `PermitRootLogin` en no
