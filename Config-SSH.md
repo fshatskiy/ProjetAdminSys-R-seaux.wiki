@@ -17,6 +17,7 @@ On move les clés générés dans le .ssh/authorized_keys.
 
 
 On concatène la clé publique vers le ~/.ssh/athorized_keys qui va permettre de nous connecter sur le VPS.
+
 Pour concatèner la clé publique: 
 `cat id_rsa.pub > ~/.ssh/authorized_keys`
 
