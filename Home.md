@@ -12,6 +12,6 @@ Il permet la communication entre employés par mail
 Permet la communication vocale entre employés
 
 ## Composition de notre groupe
-* Filipp Shatskiyy
+* Filipp Shatskiy
 * Constantin Mirica
 * Dominik Fiedorczuk
